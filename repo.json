@@ -5,7 +5,7 @@
     "InternalName": "PvpSeriesAutopilot",
     "AssemblyVersion": "2.19.0.0",
     "TestingAssemblyVersion": "2.19.0.0",
-    "Description": "自动刷取 PvP Series 里程牌（Series Malmstones），支持水晶冲突（休闲/排位）、前线，以及隐塞（Rival Wings·隐藏峡谷）的步兵预览支持。自动排队并战斗，直到达成你的目标。基于 XeldarAlz 的 Auto PVP Series Grind；已同步上游 2.18.1.0，并加入 Rotation Solver Reborn 循环选择与移动修复。",
+    "Description": "自动刷取 PvP Series 里程牌（Series Malmstones），支持水晶冲突（休闲/排位）、前线，以及隐塞（Rival Wings·隐藏峡谷）的步兵预览支持。自动排队并战斗，直到达成你的目标。",
     "Punchline": "替你刷取 PvP 里程牌。",
     "RepoUrl": "https://github.com/XWWANFF/FFXIV-PVPSeriesAutopilot",
     "ApplicableVersion": "any",
