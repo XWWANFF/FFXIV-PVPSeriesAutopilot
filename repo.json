@@ -5,7 +5,7 @@
     "InternalName": "PvpSeriesAutopilot",
     "AssemblyVersion": "2.21.0.0",
     "TestingAssemblyVersion": "2.21.0.0",
-    "Description": "自动刷取 PvP Series 里程牌（Series Malmstones），支持水晶冲突（休闲/排位）、前线，以及隐塞（Rival Wings·隐藏峡谷）的步兵预览支持。自动排队并战斗，直到达成你的目标。前线支持 Seal Rock 亚拉戈石文摸点/守点、无激活石文时猜点提前占位、沃刻其特战略点子占领区处理、悬崖边缘防跌落、跨层跟随与爬梯、脱战自动保持上坐骑移动；机工/诗人/舞者攻击时可保持移动；以上能力可在设置“战术”页手动调整参数。基于 XeldarAlz 的 Auto PVP Series Grind。",
+    "Description": "基于 XeldarAlz 的 Auto PVP Series Grind。",
     "Punchline": "替你刷取 PvP 里程牌。",
     "RepoUrl": "https://github.com/XWWANFF/FFXIV-PVPSeriesAutopilot",
     "ApplicableVersion": "any",
