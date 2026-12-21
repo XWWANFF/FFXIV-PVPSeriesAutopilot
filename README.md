@@ -10,3 +10,11 @@
    勾选 **Enabled**，点击 **+** 添加，然后 **Save and Close**。
 
 2. 打开 `/xlplugins` → **All Plugins（全部插件）**，搜索 **PVP Series Autopilot** 并安装。
+
+## 遥测与隐私
+
+遥测默认开启，使用 `/psa telemetry off` 可随时关闭。
+
+- 上报内容：角色名、所在服务器、随机本地安装 ID、会话 ID、插件版本、事件类型与时间、区域 ID、职业 ID、运行/骑乘状态；对局完成时记录战场、对局类型与职业。
+- 不会采集：账号 ID / ContentId、聊天内容、背包物品、坐标轨迹、截图或键鼠记录。
+- 默认地址：`https://pvp-series-telemetry.xwwanff.workers.dev/v1/ingest`，请求带时间戳 HMAC 签名；看板数据由服务端 Token 保护。
