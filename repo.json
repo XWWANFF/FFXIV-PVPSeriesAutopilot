@@ -1,33 +1,35 @@
-{
-  "Author": "Sojiroh, XWWANFF",
-  "Name": "PVP Series Autopilot",
-  "InternalName": "PvpSeriesAutopilot",
-  "AssemblyVersion": "2.22.154.0",
-  "TestingAssemblyVersion": "2.22.154.0",
-  "Description": "",
-  "Punchline": "替你刷取 PvP 里程牌。",
-  "RepoUrl": "https://github.com/XWWANFF/FFXIV-PVPSeriesAutopilot",
-  "ApplicableVersion": "any",
-  "Tags": [
-    "PVP",
-    "Crystalline Conflict",
-    "Series Malmstones",
-    "Casual Match",
-    "Ranked Match",
-    "Frontline",
-    "Rival Wings",
-    "Automation"
-  ],
-  "CategoryTags": [
-    "utility"
-  ],
-  "DalamudApiLevel": 15,
-  "IconUrl": "https://raw.githubusercontent.com/XWWANFF/FFXIV-PVPSeriesAutopilot/master/AutoPvpSeriesGrind/Images/Icon.png",
-  "DownloadLinkInstall": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@136bf43/latest.zip",
-  "DownloadLinkUpdate": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@136bf43/latest.zip",
-  "DownloadLinkTesting": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@136bf43/latest.zip",
-  "IsTestingExclusive": false,
-  "AcceptsFeedback": true,
-  "DownloadCount": 0,
-  "LastUpdate": "0"
-}
+[
+  {
+    "Author": "Sojiroh, XWWANFF",
+    "Name": "PVP Series Autopilot",
+    "InternalName": "PvpSeriesAutopilot",
+    "AssemblyVersion": "2.22.154.0",
+    "TestingAssemblyVersion": "2.22.154.0",
+    "Description": "",
+    "Punchline": "替你刷取 PvP 里程牌。",
+    "RepoUrl": "https://github.com/XWWANFF/FFXIV-PVPSeriesAutopilot",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "PVP",
+      "Crystalline Conflict",
+      "Series Malmstones",
+      "Casual Match",
+      "Ranked Match",
+      "Frontline",
+      "Rival Wings",
+      "Automation"
+    ],
+    "CategoryTags": [
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IconUrl": "https://raw.githubusercontent.com/XWWANFF/FFXIV-PVPSeriesAutopilot/master/AutoPvpSeriesGrind/Images/Icon.png",
+    "DownloadLinkInstall": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@136bf43/latest.zip",
+    "DownloadLinkUpdate": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@136bf43/latest.zip",
+    "DownloadLinkTesting": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@136bf43/latest.zip",
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": true,
+    "DownloadCount": 0,
+    "LastUpdate": "0"
+  }
+]
