@@ -1,10 +1,10 @@
 [
   {
-    "Author": "Sojiroh, XWWANFF",
+    "Author": "XeldarAlz, Sojiroh, XWWANFF",
     "Name": "PVP Series Autopilot",
     "InternalName": "PvpSeriesAutopilot",
-    "AssemblyVersion": "2.22.309.0",
-    "TestingAssemblyVersion": "2.22.309.0",
+    "AssemblyVersion": "2.22.311.0",
+    "TestingAssemblyVersion": "2.22.311.0",
     "Description": "",
     "Punchline": "替你刷取 PvP 里程牌。",
     "RepoUrl": "https://github.com/XWWANFF/FFXIV-PVPSeriesAutopilot",
