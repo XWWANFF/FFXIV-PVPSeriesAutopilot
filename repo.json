@@ -24,13 +24,14 @@
     ],
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/XWWANFF/FFXIV-PVPSeriesAutopilot/master/AutoPvpSeriesGrind/Images/Icon.png",
-    "DownloadLinkInstall": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@5ff28c995ea5adfdc2f89fcd7e58dfec1eb32917/latest.zip",
-    "DownloadLinkUpdate": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@5ff28c995ea5adfdc2f89fcd7e58dfec1eb32917/latest.zip",
-    "DownloadLinkTesting": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@5ff28c995ea5adfdc2f89fcd7e58dfec1eb32917/latest.zip",
+    "DownloadLinkInstall": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@95a12526913e73e283467c59716094a3fcf6dcc2/latest.zip",
+    "DownloadLinkUpdate": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@95a12526913e73e283467c59716094a3fcf6dcc2/latest.zip",
+    "DownloadLinkTesting": "https://gcore.jsdelivr.net/gh/XWWANFF/FFXIV-PVPSeriesAutopilot@95a12526913e73e283467c59716094a3fcf6dcc2/latest.zip",
     "IsTestingExclusive": false,
     "AcceptsFeedback": true,
     "DownloadCount": 0,
     "LastUpdate": "0"
   }
 ]
+
 
